@@ -1,4 +1,4 @@
-# Jour 18 — 2322 habitants ; piège sur la côte B 15 / A 12 : le garde traître capturé sur la plage ; tribunal de @titouanlbn ; trésor 1166 + 208 = 1374 / 2000 (armée de l'air) ; question : A on le juge / B il devient notre espion
+# Jour 18 — 2324 habitants ; piège sur la côte B 15 / A 12 : le garde traître capturé sur la plage ; tribunal de @titouanlbn ; trésor 1166 + 208 = 1374 / 2000 (armée de l'air) ; question : A on le juge / B il devient notre espion
 
 Ici, si tu t'abonnes, tu deviens habitant… et cette nuit, on a piégé un traître !
 Jour dix-huit : filets, torches… capturé !
