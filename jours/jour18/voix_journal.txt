@@ -1,0 +1,4 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+469 caractères
+voix.mp3 écrite
+mots.json : 78 mots, calage 87%, fin à 31.0 s
