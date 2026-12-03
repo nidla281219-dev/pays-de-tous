@@ -1,0 +1,11 @@
+{
+ "jour": 18,
+ "slides": [
+  {"img": "img_0.5.jpg", "cadre": 0.4, "haut": "JOUR 18", "titre": "PIÉGÉ CETTE", "jaune": "NUIT", "badge": "2 321 HABITANTS", "texte": "Un traître sur notre plage… on l'attendait.", "sous": "Glisse >>"},
+  {"img": "img_5.6.jpg", "cadre": 0.5, "haut": "VOUS AVEZ VOTÉ", "titre": "ON PIÈGE", "jaune": "LA CÔTE", "texte": "Ici, chaque abonné est un habitant. Ce sont les commentaires qui décident.", "sous": "Piège 15 voix · Rattraper 12"},
+  {"img": "img_7.9.jpg", "cadre": 0.5, "haut": "FILETS, TORCHES…", "titre": "LE TRAÎTRE", "jaune": "CAPTURÉ !", "texte": "Il a débarqué la nuit. Nos soldats l'attendaient sur la plage."},
+  {"img": "img_10.6.jpg", "cadre": 0.5, "haut": "CONSTRUIT POUR VOUS", "titre": "LE TRIBUNAL", "jaune": "de titouanlbn", "texte": "« Il faudrait un tribunal maintenant » : c'est fait."},
+  {"img": "img_13.5.jpg", "cadre": 0.45, "haut": "SAUF QUE…", "titre": "LE ROI PRÉPARE", "jaune": "UNE FLOTTE", "texte": "Le traître a tout avoué… mais il n'a plus notre carte."},
+  {"img": "img_15.5.jpg", "cadre": 0.6, "haut": "À TOI DE VOTER", "titre": "LE TRAÎTRE :", "jaune": "LE JUGER OU L'ESPION ?", "liste": ["A · on le juge au tribunal", "B · il devient notre espion"], "tresor": true, "sous": "Réponds en commentaire"}
+ ]
+}
