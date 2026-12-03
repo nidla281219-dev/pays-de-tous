@@ -1,7 +1,7 @@
-# Ventes — Les Hauts de Plavulca (mis à jour 02.12.2026 02:49 UTC)
+# Ventes — Les Hauts de Plavulca (mis à jour 03.12.2026 02:30 UTC)
 
-- Paniers ouverts (page de paiement affichée) : **64**
-- Payés : **9** · abandonnés ou en cours : 55
+- Paniers ouverts (page de paiement affichée) : **65**
+- Payés : **9** · abandonnés ou en cours : 56
 - Chiffre d'affaires : **145.53 €** (avant frais Stripe)
 - Acheteurs d'accord pour les e-mails (sortie du jeu) : **7** (adresses uniquement dans Stripe)
 
