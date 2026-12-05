@@ -1,6 +1,6 @@
 {
  "jour": 19,
- "habitants": 2332,
+ "habitants": 2334,
  "nom": "Vulkaris",
  "drapeau": {
   "fond": "sautoir",
@@ -321,7 +321,7 @@
   },
   {
    "jour": 19,
-   "resume": "2332 habitants. Traître B espion 5 / A juger 1. Musée de torxo59. empereur.pe Ambassadeur (+3). Trésor 1464/2000. Vote : flotte A attaquer / B piège forteresse. Suspense : l'espion ment-il ?"
+   "resume": "2334 habitants. Traître B espion 5 / A juger 1. Musée de torxo59. empereur.pe Ambassadeur (+3). Trésor 1496/2000. Vote : flotte A attaquer / B piège forteresse. Suspense : l'espion ment-il ?"
   }
  ],
  "habitants_detail": {
@@ -370,7 +370,7 @@
   },
   "musée de @torxo59 (jour 19, il veut être archiviste)"
  ],
- "tresor": 1464,
+ "tresor": 1496,
  "tresor_detail": {
   "avant": 494,
   "likes_jour14": {
@@ -463,7 +463,7 @@
   "resultat": "la nuit, le garde traître débarque : filets et torches, capturé sur la plage ; il n'a plus la carte ; il avoue que le roi prépare une flotte"
  },
  "espion": {
-  "vote": "B espion 5 voix (YT 2, IG 3) / A juger 1 (IG 1, 3 likes)",
+  "vote": "B espion 8 voix (YT 2, IG 6) / A juger 3 (YT 1, IG 2, 7 likes) — recompté le 05.12",
   "resultat": "le traître devient notre espion ; il revient : la flotte du roi arrive dans 3 jours"
  }
 }
