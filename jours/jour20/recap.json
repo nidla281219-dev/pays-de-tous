@@ -1,0 +1,97 @@
+{
+ "jour": 20,
+ "fond": "img_1.6.jpg",
+ "chiffres": [
+  [
+   "HABITANTS",
+   "2 336"
+  ],
+  [
+   "NAVIRES PIÉGÉS",
+   "5"
+  ],
+  [
+   "TRÉSOR",
+   "1 575 💰"
+  ]
+ ],
+ "tresor": [
+  1575,
+  2000,
+  "armée de l'air"
+ ],
+ "decisions": [
+  "On piège la flotte : 10 voix contre 4"
+ ],
+ "construits": [
+  "Boutique de pêche de chabaud312"
+ ],
+ "quartier": [],
+ "question": "La flotte est piégée : on la coule ou on la capture ?",
+ "options": [
+  "A · on la coule",
+  "B · on la capture pour notre marine"
+ ],
+ "slides": [
+  {
+   "img": "img_1.6.jpg",
+   "cadre": 0.55,
+   "haut": "LE JOURNAL DE VULKARIS",
+   "titre": "FLOTTE",
+   "jaune": "PIÉGÉE !",
+   "badge": "2 336 HABITANTS",
+   "texte": "Des inconnus ont tendu un piège à toute la flotte du roi. Voici comment.",
+   "sous": "Glisse >>"
+  },
+  {
+   "img": "img_10.8.jpg",
+   "cadre": 0.5,
+   "haut": "VOUS AVEZ CHOISI",
+   "titre": "LE",
+   "jaune": "PIÈGE !",
+   "texte": "Pas d'attaque : on attend la flotte du roi à la forteresse.",
+   "sous": "Piège 10 voix · Attaquer 4"
+  },
+  {
+   "img": "img_1.8.jpg",
+   "cadre": 0.5,
+   "haut": "DANS LA BAIE",
+   "titre": "LA CHAÎNE",
+   "jaune": "SE FERME ⛓️",
+   "texte": "Les 5 navires entrent… et une chaîne géante sort de l'eau derrière eux.",
+   "sous": "Plus aucune sortie"
+  },
+  {
+   "img": "img_12.2.jpg",
+   "cadre": 0.5,
+   "haut": "VOS DEMANDES",
+   "titre": "BOUTIQUE DE PÊCHE",
+   "jaune": "de chabaud312",
+   "texte": "Poissons sur la glace, filets, barque et ponton : sur le port de la 2e île.",
+   "sous": "« pour la nourriture de l'île »"
+  },
+  {
+   "img": "img_30.5.jpg",
+   "cadre": 0.5,
+   "haut": "SAUF QUE…",
+   "titre": "LE ROI",
+   "jaune": "N'EST PAS À BORD 😱",
+   "texte": "Le pont du navire royal est vide. Où est-il passé ?",
+   "sous": "Suite demain"
+  },
+  {
+   "img": "img_15.5.jpg",
+   "cadre": 0.6,
+   "haut": "À TOI DE VOTER",
+   "titre": "ON LA COULE",
+   "jaune": "OU ON LA CAPTURE ?",
+   "liste": [
+    "A · on coule les 5 navires",
+    "B · ils deviennent notre marine"
+   ],
+   "texte": "🎖️ lorenzo_lns09 devient Ambassadeur ! Tague 3 potes = ton pseudo ici + vote ×2.",
+   "sous": "Commente A ou B",
+   "tresor": true
+  }
+ ]
+}
