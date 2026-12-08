@@ -1,6 +1,6 @@
 {
- "jour": 20,
- "habitants": 2336,
+ "jour": 21,
+ "habitants": 2352,
  "nom": "Vulkaris",
  "drapeau": {
   "fond": "sautoir",
@@ -241,9 +241,9 @@
   }
  ],
  "vote_en_cours": {
-  "jour": 20,
+  "jour": 21,
   "questions": [
-   "La flotte est piégée : A on la coule / B on la capture pour notre marine"
+   "Le roi se cache sur son île : A on va le chercher / B on fait la paix et on construit"
   ]
  },
  "historique": [
@@ -326,12 +326,16 @@
   {
    "jour": 20,
    "resume": "2336 habitants. Flotte B piège 10 / A 4 : flotte piégée à la forteresse. Boutique de pêche de chabaud312. lorenzo_lns09 Ambassadeur (+3). Trésor 1575/2000. Vote : A couler / B capturer. Suspense : le roi n'est pas à bord."
+  },
+  {
+   "jour": 21,
+   "resume": "2352 habitants. Flotte B capturer 8 / A couler 4 : notre marine double. Hôpital de Yan-k16-n. lorenzo_lns09 +3 (6 pts). Trésor 1649/2000. Vote : A chercher le roi / B paix et construire. Suspense : le roi prépare autre chose."
   }
  ],
  "habitants_detail": {
-  "youtube": 610,
-  "tiktok": 128,
-  "instagram": 1583
+  "youtube": 661,
+  "tiktok": 129,
+  "instagram": 1562
  },
  "nom_par": "@c_c_a_a_s (Instagram, 27 likes — lu sur capture de l'utilisateur, absent de la lecture Apify)",
  "drapeau_par": "@c_c_a_a_s (Instagram, image jointe au commentaire)",
@@ -373,9 +377,10 @@
    "par": "@titouanlbn (Instagram, 4 likes)"
   },
   "musée de @torxo59 (jour 19, il veut être archiviste)",
-  "Boutique de pêche de chabaud312 (jour 20)"
+  "Boutique de pêche de chabaud312 (jour 20)",
+  "Hôpital de Yan-k16-n (jour 21, 2e île, là depuis le jour 1)"
  ],
- "tresor": 1575,
+ "tresor": 1649,
  "tresor_detail": {
   "avant": 494,
   "likes_jour14": {
@@ -385,7 +390,8 @@
   },
   "jour17": 191,
   "jour18": 208,
-  "jour19": 78
+  "jour19": 78,
+  "jour20": 74
  },
  "objectif": {
   "nom": "armée de l'air (idée de @StanislasHobetKrauth)",
@@ -455,7 +461,7 @@
   "Clutcche": 9,
   "benncarakram": 3,
   "empereur.pe": 3,
-  "lorenzo_lns09": 3
+  "lorenzo_lns09": 6
  },
  "forteresse": {
   "vote": "B deuxième ville 31 voix (YT 3, TT 1, IG 27, 52 likes) / A raser 2 (IG 2)",
@@ -476,5 +482,9 @@
  "piege_flotte": {
   "vote": "B piège 10 voix (YT 2, IG 8, 8 likes) / A attaquer 4 (YT 1, IG 3)",
   "resultat": "la flotte du roi entre dans la baie de la forteresse, la chaîne se ferme : flotte piégée ; le roi n'est pas à bord"
+ },
+ "capture_flotte": {
+  "vote": "B capturer 8 voix (YT 2, IG 6, 6 likes) / A couler 4 (YT 2, IG 2)",
+  "resultat": "la flotte du roi hisse notre drapeau : notre marine double ; un marin avoue que le roi se cache sur son île"
  }
 }
