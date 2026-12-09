@@ -1,6 +1,6 @@
 {
  "jour": 21,
- "habitants": 2352,
+ "habitants": 2349,
  "nom": "Vulkaris",
  "drapeau": {
   "fond": "sautoir",
@@ -329,7 +329,7 @@
   },
   {
    "jour": 21,
-   "resume": "2352 habitants. Flotte B capturer 8 / A couler 4 : notre marine double. Hôpital de Yan-k16-n. lorenzo_lns09 +3 (6 pts). Trésor 1649/2000. Vote : A chercher le roi / B paix et construire. Suspense : le roi prépare autre chose."
+   "resume": "2349 habitants. Flotte B capturer 8 / A couler 4 : notre marine double. Hôpital de Yan-k16-n. lorenzo_lns09 +3 (6 pts). Trésor 1656/2000. Vote : A chercher le roi / B paix et construire. Suspense : le roi prépare autre chose."
   }
  ],
  "habitants_detail": {
@@ -380,7 +380,7 @@
   "Boutique de pêche de chabaud312 (jour 20)",
   "Hôpital de Yan-k16-n (jour 21, 2e île, là depuis le jour 1)"
  ],
- "tresor": 1649,
+ "tresor": 1656,
  "tresor_detail": {
   "avant": 494,
   "likes_jour14": {
@@ -391,7 +391,7 @@
   "jour17": 191,
   "jour18": 208,
   "jour19": 78,
-  "jour20": 74
+  "jour20": 81
  },
  "objectif": {
   "nom": "armée de l'air (idée de @StanislasHobetKrauth)",
