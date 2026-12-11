@@ -1,6 +1,6 @@
 {
  "jour": 21,
- "habitants": 2348,
+ "habitants": 2347,
  "nom": "Vulkaris",
  "drapeau": {
   "fond": "sautoir",
@@ -380,7 +380,7 @@
   "Boutique de pêche de chabaud312 (jour 20)",
   "Hôpital de Yan-k16-n (jour 21, 2e île, là depuis le jour 1)"
  ],
- "tresor": 1657,
+ "tresor": 1658,
  "tresor_detail": {
   "avant": 494,
   "likes_jour14": {
@@ -391,7 +391,7 @@
   "jour17": 191,
   "jour18": 208,
   "jour19": 78,
-  "jour20": 82
+  "jour20": 83
  },
  "objectif": {
   "nom": "armée de l'air (idée de @StanislasHobetKrauth)",
