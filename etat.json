@@ -1,6 +1,6 @@
 {
- "jour": 21,
- "habitants": 2347,
+ "jour": 22,
+ "habitants": 2355,
  "nom": "Vulkaris",
  "drapeau": {
   "fond": "sautoir",
@@ -241,9 +241,9 @@
   }
  ],
  "vote_en_cours": {
-  "jour": 21,
+  "jour": 22,
   "questions": [
-   "Le roi se cache sur son île : A on va le chercher / B on fait la paix"
+   "Le roi exige ses navires pour la paix : A on les rend / B on les garde"
   ]
  },
  "historique": [
@@ -330,6 +330,10 @@
   {
    "jour": 21,
    "resume": "2348 habitants. Flotte B capturer 8 / A couler 4 : notre marine double. Hôpital de Yan-k16-n. lorenzo_lns09 +3 (6 pts). Trésor 1657/2000. Vote : A chercher le roi / B paix et construire. Suspense : le roi prépare autre chose."
+  },
+  {
+   "jour": 22,
+   "resume": "2355 habitants. Roi B paix 9 / A chercher 5 : on offre la paix. Gare de zapeurmasquer (train entre les 2 îles). lorenzo_lns09 +3 (9 pts). Trésor 1727/2000. Vote : A rendre les navires / B les garder. Suspense : un roi sans flotte n'a plus rien à perdre."
   }
  ],
  "habitants_detail": {
@@ -378,9 +382,10 @@
   },
   "musée de @torxo59 (jour 19, il veut être archiviste)",
   "Boutique de pêche de chabaud312 (jour 20)",
-  "Hôpital de Yan-k16-n (jour 21, 2e île, là depuis le jour 1)"
+  "Hôpital de Yan-k16-n (jour 21, 2e île, là depuis le jour 1)",
+  "Gare de zapeurmasquer (jour 22, train entre nos deux îles)"
  ],
- "tresor": 1658,
+ "tresor": 1727,
  "tresor_detail": {
   "avant": 494,
   "likes_jour14": {
@@ -391,7 +396,8 @@
   "jour17": 191,
   "jour18": 208,
   "jour19": 78,
-  "jour20": 83
+  "jour20": 83,
+  "jour21": 69
  },
  "objectif": {
   "nom": "armée de l'air (idée de @StanislasHobetKrauth)",
@@ -434,8 +440,8 @@
   "message": "leur roi propose la paix contre la moitié du trésor"
  },
  "paix": {
-  "vote": "B refuser 49 voix (YT 4, IG 45, 88 likes) / A payer 23 (YT 9, TT 1, IG 13, 35 likes)",
-  "resultat": "refus : le messager repart, la flotte ennemie se prépare"
+  "vote": "B paix 9 voix (YT 1, IG 8, 8 likes) / A chercher le roi 5 (YT 2, IG 3)",
+  "resultat": "on offre la paix au roi ; il exige qu'on lui rende ses navires"
  },
  "invasion": {
   "vote": "B envahir 54 voix (YT 8, TT 2, IG 44, 75 likes) / A faire payer la paix 24 (YT 2, IG 22, 41 likes)",
@@ -461,7 +467,7 @@
   "Clutcche": 9,
   "benncarakram": 3,
   "empereur.pe": 3,
-  "lorenzo_lns09": 6
+  "lorenzo_lns09": 9
  },
  "forteresse": {
   "vote": "B deuxième ville 31 voix (YT 3, TT 1, IG 27, 52 likes) / A raser 2 (IG 2)",
