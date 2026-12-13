@@ -440,8 +440,8 @@
   "message": "leur roi propose la paix contre la moitié du trésor"
  },
  "paix": {
-  "vote": "B paix 9 voix (YT 1, IG 8, 8 likes) / A chercher le roi 5 (YT 2, IG 3)",
-  "resultat": "on offre la paix au roi ; il exige qu'on lui rende ses navires"
+  "vote": "B refuser 49 voix (YT 4, IG 45, 88 likes) / A payer 23 (YT 9, TT 1, IG 13, 35 likes)",
+  "resultat": "refus : le messager repart, la flotte ennemie se prépare"
  },
  "invasion": {
   "vote": "B envahir 54 voix (YT 8, TT 2, IG 44, 75 likes) / A faire payer la paix 24 (YT 2, IG 22, 41 likes)",
@@ -492,5 +492,9 @@
  "capture_flotte": {
   "vote": "B capturer 8 voix (YT 2, IG 6, 6 likes) / A couler 4 (YT 2, IG 2)",
   "resultat": "la flotte du roi hisse notre drapeau : notre marine double ; un marin avoue que le roi se cache sur son île"
+ },
+ "paix_roi": {
+  "vote": "B paix 9 voix (YT 1, IG 8, 8 likes) / A chercher le roi 5 (YT 2, IG 3)",
+  "resultat": "on offre la paix au roi ; il exige qu'on lui rende ses navires"
  }
 }
