@@ -25,6 +25,21 @@ res = {}
 for r, f in [('YT', 'youtube'), ('TT', 'tiktok'), ('IG', 'instagram')]:
     p = os.path.join(D, f'commentaires_{f}.json')
     if os.path.exists(p): res[r] = json.load(open(p))
+# Vidéo déjà comptée un jour précédent (rien posté sur ce réseau → le lecteur retombe sur l'ancienne vidéo) :
+# on garde les abonnés, mais ni ses votes ni ses likes, sinon ils sont comptés deux fois.
+for r, f in [('YT', 'youtube'), ('TT', 'tiktok'), ('IG', 'instagram')]:
+    if r not in res: continue
+    vues_avant = {}
+    for j in range(1, int(n) if n.isdigit() else 1):
+        p = os.path.join(ICI, '..', 'jours', f'jour{j}', f'commentaires_{f}.json')
+        if os.path.exists(p):
+            for v in json.load(open(p)).get('videos') or []: vues_avant.setdefault(v.get('url') or v.get('id'), j)
+    garde = []
+    for v in res[r].get('videos') or []:
+        j = vues_avant.get(v.get('url') or v.get('id'))
+        if j: print(f"⚠️ {r} : pas de vidéo du jour {n} trouvée, celle lue est déjà comptée au jour {j} → votes et likes IGNORÉS")
+        else: garde.append(v)
+    res[r]['videos'] = garde
 autres = os.path.join(D, 'commentaires_autres.txt')
 
 tot = defaultdict(int)

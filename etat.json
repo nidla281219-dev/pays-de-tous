@@ -1,6 +1,6 @@
 {
   "jour": 22,
-  "habitants": 2352,
+  "habitants": 2351,
   "nom": "Vulkaris",
   "drapeau": {
     "fond": "sautoir",
@@ -243,7 +243,7 @@
   "vote_en_cours": {
     "jour": 22,
     "questions": [
-      "Le roi exige ses navires pour la paix : A on les rend / B on les garde"
+      "Le roi demande à devenir habitant : A on l'accepte / B on le chasse"
     ]
   },
   "historique": [
@@ -333,13 +333,13 @@
     },
     {
       "jour": 22,
-      "resume": "2355 habitants. Roi B paix 9 / A chercher 5 : on offre la paix. Gare de zapeurmasquer (train entre les 2 îles). lorenzo_lns09 +3 (9 pts). Trésor 1727/2000. Vote : A rendre les navires / B les garder. Suspense : un roi sans flotte n'a plus rien à perdre."
+      "resume": "2351 habitants. Roi A chercher 2 / B paix 1 (YouTube seul, Instagram et TikTok du jour 21 introuvables) : on trouve le roi. Gare de zapeurmasquer (train entre les 2 îles). Trésor 1676/2000. Vote : le roi veut devenir habitant, A accepter / B chasser. Suspense : il cache une carte."
     }
   ],
   "habitants_detail": {
-    "youtube": 660,
+    "youtube": 669,
     "tiktok": 127,
-    "instagram": 1561
+    "instagram": 1555
   },
   "nom_par": "@c_c_a_a_s (Instagram, 27 likes — lu sur capture de l'utilisateur, absent de la lecture Apify)",
   "drapeau_par": "@c_c_a_a_s (Instagram, image jointe au commentaire)",
@@ -385,7 +385,7 @@
     "Hôpital de Yan-k16-n (jour 21, 2e île, là depuis le jour 1)",
     "Gare de zapeurmasquer (jour 22, train entre nos deux îles)"
   ],
-  "tresor": 1727,
+  "tresor": 1676,
   "tresor_detail": {
     "avant": 494,
     "likes_jour14": {
@@ -397,7 +397,7 @@
     "jour18": 208,
     "jour19": 78,
     "jour20": 83,
-    "jour21": 69
+    "jour21": 18
   },
   "objectif": {
     "nom": "armée de l'air (idée de @StanislasHobetKrauth)",
@@ -467,7 +467,7 @@
     "Clutcche": 9,
     "benncarakram": 3,
     "empereur.pe": 3,
-    "lorenzo_lns09": 9
+    "lorenzo_lns09": 3
   },
   "forteresse": {
     "vote": "B deuxième ville 31 voix (YT 3, TT 1, IG 27, 52 likes) / A raser 2 (IG 2)",
@@ -494,7 +494,7 @@
     "resultat": "la flotte du roi hisse notre drapeau : notre marine double ; un marin avoue que le roi se cache sur son île"
   },
   "paix_roi": {
-    "vote": "B paix 7 voix (YT 1, IG 6, 7 likes) / A chercher le roi 6 (YT 4, IG 2, 1 like) — recompté le 14.12 (+2 « guerre/attaque » hors option)",
-    "resultat": "on offre la paix au roi ; il exige qu'on lui rende ses navires"
+    "vote": "A chercher le roi 2 voix (YT 2, 1 like) / B paix 1 (YT 1, 1 like) — recompté le 15.12 ; +1 « faire la guerre » hors option. L'ancien compte (B 7 / A 6) additionnait par erreur les commentaires Instagram du jour 19",
+    "resultat": "on part chercher le roi : trouvé seul, caché sur son île ; il demande à devenir simple habitant"
   }
 }
