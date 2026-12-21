@@ -1,4 +1,4 @@
-# Ventes — Les Hauts de Plavulca (mis à jour 21.12.2026 00:27 UTC)
+# Ventes — Les Hauts de Plavulca (mis à jour 21.12.2026 10:45 UTC)
 
 - Paniers ouverts (page de paiement affichée) : **65**
 - Payés : **9** · abandonnés ou en cours : 56
